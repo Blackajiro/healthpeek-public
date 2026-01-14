@@ -1,0 +1,19 @@
+Privacy Policy for HealthPeek
+Last updated: January 14, 2026
+
+Your privacy is critically important to us. HealthPeek is designed to be private by default.
+
+1. Data Collection and Usage
+HealthPeek works directly with Apple HealthKit.
+We do not collect your personal data.
+We do not send your health data to any external server.
+All analysis of your mood, sleep, and energy happens locally on your device.
+
+2. HealthKit Integration
+HealthPeek requests access to read and write data to Apple HealthKit (e.g., Sleep Analysis, Mood, Energy). This data is used solely to display insights and trends within the application. You can revoke access at any time in your iPhone's Settings > Health > Data Access & Devices.
+
+3. Storage
+Your journal entries and app-specific preferences are stored locally on your device (and in your personal iCloud if enabled). We do not have access to this data.
+
+4. Contact Us
+If you have any questions about this Privacy Policy, please contact us at: michael.gorini@icloud.com
